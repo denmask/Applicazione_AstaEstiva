@@ -1,0 +1,31 @@
+{
+  "app": {
+    "name": "Asta Estiva Fantallenatori",
+    "version": "1.0.0",
+    "description": "Gestione asta estiva per leghe di fantacalcio"
+  },
+  "settings": {
+    "numTeams": 8,
+    "defaultCredits": 500,
+    "storageKeys": {
+      "teams": "asta_teams",
+      "players": "asta_players"
+    }
+  },
+  "colors": [
+    { "hex": "#FF6B1A", "name": "Arancio" },
+    { "hex": "#00B4D8", "name": "Azzurro" },
+    { "hex": "#06D6A0", "name": "Verde" },
+    { "hex": "#FFD166", "name": "Giallo" },
+    { "hex": "#EF476F", "name": "Rosa" },
+    { "hex": "#A78BFA", "name": "Viola" },
+    { "hex": "#F59E0B", "name": "Ambra" },
+    { "hex": "#34D399", "name": "Smeraldo" }
+  ],
+  "roles": [
+    { "code": "P", "label": "Portiere" },
+    { "code": "D", "label": "Difensore" },
+    { "code": "C", "label": "Centrocampista" },
+    { "code": "A", "label": "Attaccante" }
+  ]
+}
